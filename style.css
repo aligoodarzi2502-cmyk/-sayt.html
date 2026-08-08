@@ -1,0 +1,131 @@
+header{
+    font-size:24px ;
+}
+
+
+
+body{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.cantiner{
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: 20px;
+}
+
+
+.card{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    border: 1px solid black;
+    padding: 10px;
+    height: 350px;
+    width: 350px;
+    text-align: center;
+}
+
+#dastebandi{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    background-color: dimgray;
+    color: white;
+    border: 1px black solid;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.btnone{
+    background-color: white;
+    color: black;
+
+}
+
+.btntwo{
+    background-color: white;
+    color: black;
+
+}
+.btnall{
+    background-color: white;
+    color: black;
+
+}
+.btnone:hover{
+     transform:translateY(2px);
+}
+
+.btntwo:hover{
+ 
+     transform:translateY(2px);
+}
+
+.btnall:hover{
+    
+     transform:translateY(2px);
+}
+
+.icon {
+    font-size: 20px;
+    border: 1px solid black;
+}
+
+.btn {
+    background-color: rgb(32, 86, 187);
+    color: #f8f8f8;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    height: 50px;
+    width: 180px;
+}
+
+.btn:hover{
+    background-color: rgb(43, 205, 226) ;
+     transform:translateY(2px);
+}
+
+.minus{
+    background-color:cadetblue;
+    width: 100px;
+    height: 30px;
+
+}
+
+.plus{
+    background-color: cadetblue;
+    width: 100px;
+    height: 30px;
+}
+
+.plus:hover{
+     transform:translateY(2px);
+}
+.minus:hover{
+     transform:translateY(2px);
+}
+.chepper{
+    border: solid 1px black;
+    display: flex;
+    gap: 20px;
+    background-color:  slategray;
+    color: #f8f8f8;
+    cursor: pointer;
+}
+.expensive{
+    border: solid 1px black;
+    display: flex;
+    gap: 20px;
+    background-color:  slategray;
+    color: #f8f8f8;
+    cursor: pointer;
+}
